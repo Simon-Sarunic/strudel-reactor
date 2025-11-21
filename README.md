@@ -2,6 +2,45 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Demonstration Video
+
+Watch my demonstration here: (https://youtu.be/is_XB4p4WB4)
+
+## DJ Controls Explanation
+
+### Instrument Toggles
+- **Pµ1$Ξ_§YN7H**: Turns the pulse synth instrument on/off - this is the main rhythmic synth sound
+- **H1_H∆7$**: Toggles the hi-hat percussion - adds the high-end rhythm pattern
+- **5µPΞR$∆W**: Controls the supersaw pad - provides atmospheric background texture
+- **B∆$$_L1NΞ**: Enables/disables the bassline - the low-end foundation of the track
+- **R∆ND0M_MΞL0D¥**: Toggles the random melody generator with customizable number parameter
+
+### Distortion Controls (Bassline Section)
+- **D1570R710N_∆M0µN7**: Slider controlling the intensity of distortion effect (range: 0.2 - 4.0)
+- **D1570R710N_CµRVΞ**: Adjusts the distortion curve shape (range: 0.1 - 0.7)
+- **Distortion Switch**: Master toggle to enable/disable all distortion effects on the bassline
+
+### Global Controls
+- **V0|µMΞ**: Master volume slider for the entire mix (range: 0 - 2)
+- **$∆VΞ_$Ξ77IΝG$**: Exports all current DJ settings to a JSON file for later use
+- **L0∆D_$Ξ77IΝG$**: Imports previously saved settings from a JSON file
+- **∆µD10_LΞVΞL$_GR∆PH**: Opens a D3.js visualization showing real-time audio levels for each instrument
+
+### Playback Controls
+- **PL∆¥**: Starts audio playback with current settings
+- **$70P**: Stops audio playback
+
+## Bonus Points - Music Knowledge
+
+I want to claim the music bonus points. To understand how Strudel's coding syntax works, I watched the Deep Acid tutorial by Switch Angel on YouTube (https://www.youtube.com/watch?v=HkgV_-nJOuE). 
+
+By following along with this tutorial, I learned how Strudel's pattern notation and audio synthesis functions work. This helped me understand:
+- How to structure musical patterns using Strudel's syntax
+- The relationship between different audio parameters (gain, distortion, filters)
+- How to layer multiple instruments using orbit channels
+
+After understanding all of this, I created my own version of the switch angel song  with additional instruments and modified most of the parameter values and settings to create a unique sound.
+
 ## Available Scripts
 
 In the project directory, you can run:
