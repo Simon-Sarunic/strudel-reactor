@@ -22,3 +22,8 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 *.vsidx
+
+# Editor and OS files
+*.user
+.DS_Store
+__MACOSX/
