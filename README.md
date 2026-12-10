@@ -1,4 +1,10 @@
-# Getting Started with Create React App
+# Strudel Reactor
+
+A React app for live-coding music with [Strudel](https://strudel.cc). DJ controls switch instruments and effects on and off by rewriting the song's pattern text before it plays. Settings save to and load from a JSON file, and a D3.js graph shows each instrument's level as the music plays.
+
+Built for the Web Technology course at the University of South Australia in 2025, on a starter template provided by the course ([Mittans/strudel_reactor](https://github.com/Mittans/strudel_reactor)). The commits from 4 November 2025 onwards are mine.
+
+## Getting started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
